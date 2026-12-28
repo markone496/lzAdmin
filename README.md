@@ -52,18 +52,6 @@ REDIS_HOST=127.0.0.1
 - `ADMIN_URL` 只填主机名（不带协议与路径）；留空表示不限制域名。
 - Redis 需配置连接信息与客户端方式（默认 `predis`），权限/配置/菜单缓存依赖 Redis。
 
-### 注册中间件
-
-中间件别名会由 `LzAdminProvider::boot()` 自动注册（`admin.login`、`admin.superuser`、`admin.auth`、`option.log`），**无需**手动修改 `app/Http/Kernel.php`。
-
-如因项目约定希望显式注册，也可在 `app/Http/Kernel.php` 的 `$routeMiddleware` 中写同名别名，结果一致：
-
-```php
-'admin.login' => \lz\admin\Middleware\AdminLogin::class,
-'admin.superuser' => \lz\admin\Middleware\AdminSuperUser::class,
-'admin.auth' => \lz\admin\Middleware\AdminAuth::class,
-'option.log' => \lz\admin\Middleware\OptionLog::class,
-```
 
 ### 初始化数据与缓存
 
