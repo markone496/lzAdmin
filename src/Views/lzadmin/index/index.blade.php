@@ -45,12 +45,7 @@
                         <dl class="layui-nav-child">
                             <dd><a lay-href="/passwordView">修改密码</a></dd>
                             <hr>
-                            <dd style="text-align: center;" id="loginOutBtn">
-                                <form method="POST" action="{{ url('loginOut') }}" style="margin: 0;">
-                                    @csrf
-                                    <button type="submit" style="background: none; border: 0; padding: 0 19px; width: 100%; line-height: inherit; color: inherit; font-size: inherit; cursor: pointer;">退出登录</button>
-                                </form>
-                            </dd>
+                            <dd><a lay-href="{{ url('loginOut') }}">退出登录</a></dd>
                         </dl>
                     </li>
                 </ul>

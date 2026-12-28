@@ -17,7 +17,7 @@ $registerRoutes = function () {
         /**** 登录 ****/
         Route::get('/login', [C\IndexController::class, 'loginView'])->name('lzadmin.login');//登陆页
         Route::post('/login', [C\IndexController::class, 'checkLogin']);//检查登录
-        Route::post('/loginOut', [C\IndexController::class, 'loginOut'])->name('lzadmin.loginOut');//退出登录
+        Route::get('/loginOut', [C\IndexController::class, 'loginOut'])->name('lzadmin.loginOut');//退出登录
 
         Route::middleware(['admin.login'])->group(function () {
             Route::get('/', [C\IndexController::class, 'indexView']);//框架页
