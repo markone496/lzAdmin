@@ -1,0 +1,34 @@
+{
+    "name": "markone496/lzadmin",
+    "description": "Quickly Build a Backend Framework (Laravel 8 + Layui admin)",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "lz\\admin\\": "src/"
+        },
+        "files": [
+            "src/function.php"
+        ]
+    },
+    "require": {
+        "php": "^7.3|^8.0",
+        "laravel/framework": "^8.5",
+        "mews/captcha": "3.3.*",
+        "predis/predis": "^2.0",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*"
+    },
+    "suggest": {
+        "ext-redis": "使用 phpredis 作为 Redis 客户端时可获得更好性能（默认使用 predis）",
+        "ext-fileinfo": "用于更准确地上传文件类型校验"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "lz\\admin\\LzAdminProvider"
+            ]
+        }
+    }
+}
