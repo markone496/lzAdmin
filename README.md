@@ -21,7 +21,7 @@
 
 ```bash
 composer create-project laravel/laravel admin   # 已有项目可跳过
-composer require markone496/admin
+composer require markone496/lzadmin
 ```
 
 发布配置、前端资源与视图（按需选择 tag）：
